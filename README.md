@@ -9,3 +9,10 @@ This repository contains my Sprint 1 guided exercises.
 - Git Commands
 - Branching and Merging
 - Pull Requests
+
+
+## My Learning Progress
+
+- Created my first Git repository.
+- Learned Git initialization and commits.
+- Created my first feature branch.
